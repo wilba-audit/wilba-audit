@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-24T01:35:03+00:00",
+  "generated_at": "2026-12-01T04:35:26+00:00",
   "locations": {
     "POL": {
       "location_id": "xlzFHtujfHhegk3xc9q2",
       "connection": "ok",
-      "total_contacts": 13503,
+      "total_contacts": 13506,
       "tag_counts": {
         "reactivate-wk1-mon": 500,
         "reactivate-wk1-thu": 500,
@@ -23,10 +23,10 @@
         "voucher-optin-pending": 107,
         "nudge-sms-may2026": 100,
         "nudge-email-may2026": 54,
+        "inbound-call-po": 42,
+        "voice-agent-sms": 42,
         "bogo-pol-lead": 41,
-        "inbound-call-po": 40,
-        "voice-agent-sms": 40,
-        "topic-party": 39,
+        "topic-party": 40,
         "half-redeemed": 32,
         "redeemed-half": 32,
         "no sms": 27,
@@ -45,10 +45,10 @@
         "redeemed-bogo": 3,
         "birthday-inquiry": 2,
         "high priority": 2,
+        "topic-fjp": 2,
         "claude-final-test": 1,
         "fjp-po": 1,
         "half-wp-pol": 1,
-        "topic-fjp": 1,
         "voucher-optin-requested": 1,
         "warm lead": 1
       },
@@ -79,25 +79,19 @@
           "utmSource": "facebook",
           "utmMedium": "paid_social",
           "campaign": "Halfprice-pol",
-          "referrer": "http://m.facebook.com"
-        },
-        {
-          "utmSource": "facebook",
-          "utmMedium": "paid_social",
-          "campaign": "Halfprice-pol",
-          "referrer": null
-        },
-        {
-          "utmSource": "facebook",
-          "utmMedium": "paid_social",
-          "campaign": "Halfprice-pol",
           "referrer": "https://facebook.com"
         },
         {
-          "utmSource": "google",
-          "utmMedium": "paid_search",
+          "utmSource": "facebook",
+          "utmMedium": "paid_social",
           "campaign": "Halfprice-pol",
-          "referrer": "https://www.google.com"
+          "referrer": "https://instagram.com"
+        },
+        {
+          "utmSource": null,
+          "utmMedium": null,
+          "campaign": null,
+          "referrer": null
         },
         {
           "utmSource": null,
@@ -109,14 +103,16 @@
           "utmSource": "facebook",
           "utmMedium": "paid_social",
           "campaign": "Halfprice-pol",
+          "referrer": "https://l.facebook.com"
+        },
+        {
+          "utmSource": "facebook",
+          "utmMedium": "paid_social",
+          "campaign": "Halfprice-pol",
           "referrer": "https://facebook.com"
         }
       ],
       "weekly_leads": [
-        {
-          "week_start": "2026-09-08",
-          "new_leads": 11
-        },
         {
           "week_start": "2026-09-15",
           "new_leads": 21
@@ -156,6 +152,10 @@
         {
           "week_start": "2026-11-17",
           "new_leads": 0
+        },
+        {
+          "week_start": "2026-11-24",
+          "new_leads": 0
         }
       ],
       "campaign_sends": {
@@ -180,9 +180,9 @@
       },
       "voice_inbound": {
         "birthday-inquiry": 2,
-        "inbound-call-po": 40,
-        "topic-party": 39,
-        "voice-agent-sms": 40
+        "inbound-call-po": 42,
+        "topic-party": 40,
+        "voice-agent-sms": 42
       },
       "metrics": {
         "voucher_delivered": 111,
@@ -198,7 +198,7 @@
     "WP": {
       "location_id": "yaRfypmZfcGDtpGEz3Gz",
       "connection": "ok",
-      "total_contacts": 37140,
+      "total_contacts": 37141,
       "tag_counts": {
         "reactivate-wk1-tue": 500,
         "reactivate-wk1-sun": 499,
@@ -261,8 +261,7 @@
       "redemptions_by_channel": {
         "other/referral": 53,
         "facebook": 23,
-        "google": 11,
-        "direct/unknown": 1
+        "google": 12
       },
       "attribution_samples": [
         {
@@ -278,10 +277,10 @@
           "referrer": null
         },
         {
-          "utmSource": null,
-          "utmMedium": null,
-          "campaign": null,
-          "referrer": null
+          "utmSource": "facebook",
+          "utmMedium": "paid_social",
+          "campaign": "Halfprice-wp",
+          "referrer": "http://m.facebook.com"
         },
         {
           "utmSource": null,
@@ -296,17 +295,13 @@
           "referrer": null
         },
         {
-          "utmSource": null,
-          "utmMedium": null,
-          "campaign": null,
-          "referrer": "https://www.google.com"
+          "utmSource": "google",
+          "utmMedium": "paid_search",
+          "campaign": "Halfprice-wp",
+          "referrer": null
         }
       ],
       "weekly_leads": [
-        {
-          "week_start": "2026-09-08",
-          "new_leads": 1
-        },
         {
           "week_start": "2026-09-15",
           "new_leads": 3
@@ -345,6 +340,10 @@
         },
         {
           "week_start": "2026-11-17",
+          "new_leads": 0
+        },
+        {
+          "week_start": "2026-11-24",
           "new_leads": 0
         }
       ],
