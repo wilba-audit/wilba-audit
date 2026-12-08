@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T04:35:26+00:00",
+  "generated_at": "2026-12-08T03:26:49+00:00",
   "locations": {
     "POL": {
       "location_id": "xlzFHtujfHhegk3xc9q2",
@@ -76,10 +76,28 @@
       },
       "attribution_samples": [
         {
+          "utmSource": "google",
+          "utmMedium": "paid_search",
+          "campaign": "Halfprice-pol",
+          "referrer": "https://www.google.com"
+        },
+        {
+          "utmSource": "google",
+          "utmMedium": "paid_search",
+          "campaign": "Bogo-pol",
+          "referrer": null
+        },
+        {
+          "utmSource": "google",
+          "utmMedium": "paid_search",
+          "campaign": "Halfprice-pol",
+          "referrer": "https://www.google.com"
+        },
+        {
           "utmSource": "facebook",
           "utmMedium": "paid_social",
           "campaign": "Halfprice-pol",
-          "referrer": "https://facebook.com"
+          "referrer": "http://m.facebook.com"
         },
         {
           "utmSource": "facebook",
@@ -92,31 +110,9 @@
           "utmMedium": null,
           "campaign": null,
           "referrer": null
-        },
-        {
-          "utmSource": null,
-          "utmMedium": null,
-          "campaign": null,
-          "referrer": null
-        },
-        {
-          "utmSource": "facebook",
-          "utmMedium": "paid_social",
-          "campaign": "Halfprice-pol",
-          "referrer": "https://l.facebook.com"
-        },
-        {
-          "utmSource": "facebook",
-          "utmMedium": "paid_social",
-          "campaign": "Halfprice-pol",
-          "referrer": "https://facebook.com"
         }
       ],
       "weekly_leads": [
-        {
-          "week_start": "2026-09-15",
-          "new_leads": 21
-        },
         {
           "week_start": "2026-09-22",
           "new_leads": 0
@@ -155,6 +151,10 @@
         },
         {
           "week_start": "2026-11-24",
+          "new_leads": 0
+        },
+        {
+          "week_start": "2026-12-01",
           "new_leads": 0
         }
       ],
@@ -198,7 +198,7 @@
     "WP": {
       "location_id": "yaRfypmZfcGDtpGEz3Gz",
       "connection": "ok",
-      "total_contacts": 37141,
+      "total_contacts": 37142,
       "tag_counts": {
         "reactivate-wk1-tue": 500,
         "reactivate-wk1-sun": 499,
@@ -277,35 +277,31 @@
           "referrer": null
         },
         {
+          "utmSource": null,
+          "utmMedium": null,
+          "campaign": null,
+          "referrer": null
+        },
+        {
+          "utmSource": null,
+          "utmMedium": null,
+          "campaign": null,
+          "referrer": "https://www.google.com"
+        },
+        {
+          "utmSource": null,
+          "utmMedium": null,
+          "campaign": null,
+          "referrer": null
+        },
+        {
           "utmSource": "facebook",
           "utmMedium": "paid_social",
           "campaign": "Halfprice-wp",
           "referrer": "http://m.facebook.com"
-        },
-        {
-          "utmSource": null,
-          "utmMedium": null,
-          "campaign": null,
-          "referrer": null
-        },
-        {
-          "utmSource": null,
-          "utmMedium": null,
-          "campaign": null,
-          "referrer": null
-        },
-        {
-          "utmSource": "google",
-          "utmMedium": "paid_search",
-          "campaign": "Halfprice-wp",
-          "referrer": null
         }
       ],
       "weekly_leads": [
-        {
-          "week_start": "2026-09-15",
-          "new_leads": 3
-        },
         {
           "week_start": "2026-09-22",
           "new_leads": 0
@@ -344,6 +340,10 @@
         },
         {
           "week_start": "2026-11-24",
+          "new_leads": 0
+        },
+        {
+          "week_start": "2026-12-01",
           "new_leads": 0
         }
       ],
